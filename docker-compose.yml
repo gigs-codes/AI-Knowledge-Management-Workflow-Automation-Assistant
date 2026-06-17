@@ -1,0 +1,17 @@
+services:
+  akma-api:
+    build: .
+    image: akma:latest
+    container_name: akma-api
+    ports:
+      - "8000:8000"
+    environment:
+      PYTHONPATH: /app/src
+      # Offline by default. Uncomment to use ChatGPT:
+      # AKMA_LLM_PROVIDER: openai
+      # OPENAI_API_KEY: ${OPENAI_API_KEY}
+      # AKMA_LLM_MODEL: gpt-4o-mini
+    volumes:
+      # Persist the built index across restarts (optional).
+      - ./outputs:/app/outputs
+    restart: unless-stopped

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.git/
+.gitignore
+.venv/
+venv/
+outputs/
+*.npy
+.pytest_cache/
+*.zip
+docs/
+tests/
+.DS_Store

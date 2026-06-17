@@ -1,0 +1,24 @@
+# AI Knowledge Management Assistant configuration.
+# These map onto AKMA_* environment variables (env vars take precedence).
+
+# Providers: 'fallback' (offline, default) or 'openai' for the LLM;
+#            'local' (offline, default) or 'huggingface'/'openai' for embeddings.
+llm_provider: fallback
+embedding_provider: local
+
+# Used only when provider is 'openai'.
+llm_model: gpt-4o-mini
+embedding_model: text-embedding-3-small
+
+temperature: 0.0
+
+# Chunking
+chunk_size: 800
+chunk_overlap: 120
+
+# Retrieval
+top_k: 4
+
+# Storage
+index_dir: outputs/index
+knowledge_base_dir: data/knowledge_base
